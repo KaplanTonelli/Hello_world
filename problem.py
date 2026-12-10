@@ -1,6 +1,6 @@
 """
-Explain your program
-Name - Date
+Project  code for the hello world code quest problem
+Kaplan Tonelli- December
 """
 
 
